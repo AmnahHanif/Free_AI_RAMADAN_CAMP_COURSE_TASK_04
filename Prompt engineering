@@ -1,0 +1,45 @@
+
+Question 1: Zero-Shot Prompting
+
+* Prompt: Summarize the classic story of "Cinderella" in exactly three sentences. Do not provide any other commentary.
+* Response: A young girl living in servitude to her cruel stepmother attends a royal ball with the help of a fairy godmother. She flees at midnight, leaving behind a glass slipper that the prince uses to search the kingdom for his true love. They eventually reunite, marry, and live happily ever after.
+
+Question 2: One-Shot Prompting
+
+* Prompt: I want you to reformat names from "First Last" to "Last, First."
+Example: "Alice Johnson" -> "Johnson, Alice"
+Now do the same for: "Robert Oppenheimer"
+* Response: Oppenheimer, Robert
+
+Question 3: Few-Shot Prompting
+
+* Prompt: Write a short, punchy product description for a new item based on these examples:
+1. Product: Smart Water Bottle. Description: Stay hydrated with intelligent tracking and glow-reminders.
+   2. Product: Ergonomic Chair. Description: Maximum comfort for long workdays with built-in lumbar support.
+   3. Product: Portable Blender. Description: Blend your favorite smoothies on the go, anywhere, anytime.
+Product: Solar Powered Backpack. Description:
+* Response: Adventure further while keeping your devices charged using high-efficiency solar energy.
+
+Question 4: System Prompting
+
+* Prompt: You are a Customer Support AI for "TechFlow Solutions." Here are your rules:
+1. Always use a professional yet warm tone.
+   2. Never mention our competitors (CloudSync or DataMax).
+   3. If a customer is angry, apologize immediately and offer to escalate to a human.
+   4. Keep responses under 50 words.
+User Input: I'm so frustrated! Your software crashed again and I'm thinking of switching to CloudSync.
+* Response: I am very sorry for the frustration this crash has caused. We value your business and want to make this right. I will escalate your case to a human specialist immediately to ensure your technical issues are resolved. Thank you for your patience.
+
+Question 5: Role Prompting
+
+* Prompt: Act as a seasoned High School History Teacher with 20 years of experience. In a way that is engaging for 16-year-olds, explain why the invention of the printing press was a "turning point" in human history.
+* Response: Alright class, imagine if the only way to get a "text" was if a monk spent a year hand-copying it in a basement. Information was for the 1%. Then comes Gutenberg. Suddenly, ideas spread like a viral TikTok trend. The printing press didn't just make books; it broke the monopoly on knowledge, fueled the Renaissance, and paved the way for the science and revolutions that created the modern world you live in today!
+
+Question 6: Contextual Prompting
+
+* Prompt: Context: Our local bakery, "The Golden Crust," specializes in organic sourdough. We have 200 units of surplus bread every Wednesday, we have a $50 weekly marketing budget, and we are located right next to a busy commuter train station.
+Task: Create a simple 3-step plan to reduce waste on Wednesdays using only this information.
+* Response:
+1. Commuter Flash Sale: Use a portion of the $50 budget to print "Wednesday Surplus" signs to place at the train station entrance, offering a "Buy One, Get One" deal for commuters.
+   2. Subscription Pilot: Offer a "Wednesday Bread Club" where local commuters prepay for a discounted weekly loaf, ensuring 100+ units are sold before the day begins.
+   3. Community Donation Partnership: Use the remaining budget for delivery bags to donate any unsold units at 7:00 PM to the local shelter, building brand goodwill and eliminating waste.
